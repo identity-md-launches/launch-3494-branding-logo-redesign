@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>IMD Picks · Swarm-researched sports picks</title>
+    <meta name="description" content="Browse upcoming UFC, NHL, NFL, NBA, MLB, soccer and tennis events for free. Pay 1 IMD and the IMD Swarm researches one event: pick, probabilities, expected value, reasoning and risk." />
+    <meta name="theme-color" content="#060A08" />
+    <meta name="application-name" content="IMD Picks" />
+    <meta name="apple-mobile-web-app-title" content="IMD Picks" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="IMD Picks" />
+    <meta property="og:title" content="IMD Picks · Swarm-researched sports picks" />
+    <meta property="og:description" content="Browse free. Pay 1 IMD and the IMD Swarm researches one event. No winnings guaranteed." />
+    <meta property="og:url" content="https://imd-picks.imd.site/" />
+    <meta property="og:image" content="https://imd-picks.imd.site/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="IMD Picks logo: a metal stem and seven emerald dots forming a P around one centre dot." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="IMD Picks · Swarm-researched sports picks" />
+    <meta name="twitter:image" content="https://imd-picks.imd.site/og.png" />
+    <style>
+      /* Loading screen shown until the app mounts; React replaces #root's contents. */
+      html { background: #060A08; }
+      .splash { min-height: 100vh; min-height: 100dvh; display: grid; place-content: center; justify-items: center; gap: 16px; margin: 0; color: #9AACA3; font: 400 15px/1.5 system-ui, sans-serif; }
+      .splash svg { width: 72px; height: 72px; }
+      @media (prefers-reduced-motion: no-preference) {
+        .splash .bd { animation: splash-swarm 1.4s ease-in-out infinite; }
+        .splash .bd:nth-of-type(2) { animation-delay: 0.1s; }
+        .splash .bd:nth-of-type(3) { animation-delay: 0.2s; }
+        .splash .bd:nth-of-type(4) { animation-delay: 0.3s; }
+        .splash .bd:nth-of-type(5) { animation-delay: 0.4s; }
+        .splash .bd:nth-of-type(6) { animation-delay: 0.5s; }
+        .splash .bd:nth-of-type(7) { animation-delay: 0.6s; }
+      }
+      @keyframes splash-swarm { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <p class="splash" role="status">
+        <!--splash-mark-->
+        <span>Loading IMD Picks…</span>
+      </p>
+    </div>
+    <noscript><p style="color:#E9F1EC;text-align:center">IMD Picks needs JavaScript to load events.</p></noscript>
+    <script type="module" src="./src/main.tsx"></script>
+  </body>
+</html>
